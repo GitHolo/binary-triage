@@ -6,4 +6,4 @@ Static analysis and malware triage notes on untrusted Windows binaries, greyware
 
 | # | Case Study | Target Type | Focus |
 | :--- | :--- | :--- | :--- |
-| 01 | [Untrusted Game Mod Loader & DLL](./case-study/01-untrusted-game-mod-static-triage/README.md) | PE64 EXE + DLL (MSVC C++) | False-positive triage, `LoadLibraryA` injection, AES-128-CBC string decryption |
+| 01 | [Untrusted Game Mod Loader & DLL](./case-study/01-untrusted-game-mod-static-triage/README.md) | PE64 EXE + DLL (MSVC C++) | False-positive triage, `LoadLibraryA` injection, `AES-128-CBC` string decryption |
