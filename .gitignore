@@ -1,0 +1,6 @@
+*.exe
+*.dll
+*.i64
+*.idb
+*.log
+*.xpr
