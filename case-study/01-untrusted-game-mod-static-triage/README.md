@@ -1,4 +1,6 @@
 # Static Triage: Untrusted Game Mod Loader & DLL
+> [!NOTE]
+> **Verdict: Benign (Greyware).** `RDR2Loader.exe` is a textbook `LoadLibraryA` injector and `FamilyRDR2.dll` is a rebranded fork of open-source YimMenu/HorseMenu. Static analysis found no networking, persistence, or credential-theft indicators.
 
 ## 1. Overview & Verdict
   
